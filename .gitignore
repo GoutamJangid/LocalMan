@@ -1,0 +1,4 @@
+localman_env/
+venv/
+__pycache__/
+*.zip
