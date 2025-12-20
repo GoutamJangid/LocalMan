@@ -1,13 +1,30 @@
-# LocalMan 🐧
+# LocalMan 🐧  
 **Muscle Memory for your Terminal.**
 
-LocalMan is a Python CLI tool that acts as a Linux Command Tutor. It uses a local AI (Phi-3) to convert your natural language questions into commands and forces you to type them out to build muscle memory.
+![Python](https://img.shields.io/badge/Python-3.10%2B-blue)  
+![Platform](https://img.shields.io/badge/Platform-Pop!_OS%20%7C%20Ubuntu-orange)  
+![AI](https://img.shields.io/badge/AI-Ollama-purple)
 
-## Prerequisites (Must Read)
-Before running the code, you need to set up your environment.
+---
 
-1. **Linux**: Designed for Pop!_OS, Ubuntu, or Debian.
-2. **Ollama**: You must have [Ollama](https://ollama.com) running in the background.
-   ```bash
-   curl -fsSL [https://ollama.com/install.sh](https://ollama.com/install.sh) | sh
-   ollama pull phi3
+## 🚀 What is LocalMan?
+
+**LocalMan** is a privacy-first CLI tool for Linux.  
+It uses a **local AI model (Phi-3 via Ollama)** to translate your natural-language questions into terminal commands — but **forces you to type the command yourself**.
+
+**Stop copy-pasting. Start learning.**
+
+LocalMan is designed to build **real terminal muscle memory**, not dependency on AI copilots.
+
+---
+
+## 🛠️ Prerequisites
+
+Before running LocalMan, you must have **Ollama** installed and the required model pulled.
+
+```bash
+# 1. Install Ollama
+curl -fsSL https://ollama.com/install.sh | sh
+
+# 2. Pull the Phi-3 model (lightweight & fast)
+ollama pull phi3
